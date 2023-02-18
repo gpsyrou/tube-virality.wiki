@@ -1,4 +1,4 @@
-## Project Diary
+## Proposition
 
 ### Original ideas
 
